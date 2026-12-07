@@ -1,0 +1,2 @@
+# RAG-Document-Processing-Pinecone-Vector-Database-Integration
+Built an n8n document ingestion workflow that watches Google Drive for files, downloads them, splits text into chunks, creates OpenAI embeddings, and stores vectors in Pinecone. This useful project demonstrates document processing, text splitting, embeddings, and vector database integration for preparing knowledge sources used in RAG applications.
